@@ -1,0 +1,51 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Management Portal - Unit 5</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Student Management Portal</h1>
+        <p>Unit 5 - DOM Manipulation and JSON</p>
+    </header>
+
+    <main>
+        <section class="form-section">
+            <h2>Add / Edit Student</h2>
+
+            <form id="studentForm">
+                <input type="text" id="name" placeholder="Student Name" required>
+                <input type="text" id="roll" placeholder="Roll Number" required>
+                <input type="email" id="email" placeholder="Email Address" required>
+                <input type="text" id="course" placeholder="Course" required>
+
+                <button type="submit" id="submitBtn">Add Student</button>
+            </form>
+
+            <p id="formMessage"></p>
+        </section>
+
+        <section>
+            <h2>Registered Students</h2>
+            <div id="studentsContainer"></div>
+        </section>
+
+        <section>
+            <h2>Fetch Sample Student Data</h2>
+            <button id="loadSampleBtn">Load Sample Students</button>
+            <p id="apiMessage"></p>
+        </section>
+    </main>
+
+    <footer>
+        <p>Student Management Portal - Unit 5</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
